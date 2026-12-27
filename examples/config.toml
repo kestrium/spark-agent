@@ -1,0 +1,14 @@
+# Copy to ~/.config/spark/config.toml
+model = "xai:grok-4.7"
+
+[permissions]
+# allow runs without asking, ask waits for you, deny hides the tool from the model
+edit_file = "ask"
+shell = "ask"
+delete_file = "deny"
+
+[limits]
+requests = 25
+total_tokens = 200000
+shell_timeout = 60
+output_chars = 20000
