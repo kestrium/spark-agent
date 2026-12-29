@@ -11,7 +11,7 @@ Built on [Pydantic AI](https://pydantic.dev/docs/ai/). Runs on Grok by default, 
 You need [uv](https://docs.astral.sh/uv/) and Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/maverick-jackson/spark-agent.git
+git clone https://github.com/kestrium/spark-agent.git
 cd spark-agent
 uv sync
 uv run spark demo
